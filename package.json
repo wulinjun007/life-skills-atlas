@@ -1,0 +1,9 @@
+{
+  "name": "life-skills-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs", "check": "node check.mjs" },
+  "devDependencies": { "lucide-static": "0.468.0" }
+}
+
